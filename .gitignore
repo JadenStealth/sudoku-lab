@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# Local scratch
+*.log
+*.tmp
+
+# Grok session junk
+Grok Apps/
+
